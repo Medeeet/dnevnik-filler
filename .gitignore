@@ -1,0 +1,17 @@
+# Личные данные — не коммитить
+entries.json
+found_dates.json
+syllabus.txt
+
+# Профиль браузера с куками
+pw_profile/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
